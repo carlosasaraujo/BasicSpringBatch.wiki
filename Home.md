@@ -26,7 +26,5 @@ EntityType<Pet> Pet_ = m.entity(Pet.class);
 
 Root<Pet> pet = cq.from(Pet.class);
 
-cq.where(cb.equal(pet.get(Pet_.name), "Fido")
-
-    .and(cb.equal(pet.get(Pet_.color), "brown");
+cq.where(cb.equal(pet.get(Pet_.name), "Fido").and(cb.equal(pet.get(Pet_.color), "brown");
 
